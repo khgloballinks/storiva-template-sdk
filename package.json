@@ -1,12 +1,19 @@
 {
   "name": "template-sdk",
   "version": "1.0.0",
-  "main": "index.js",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "exports": {
+    ".": "./dist/index.js"
+  },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
-  "author": "",
+  "author": "Storiva Inc",
   "license": "ISC",
-  "description": ""
+  "description": "",
+  "peerDependencies": {
+    "react": "^18"
+  }
 }
